@@ -3,7 +3,7 @@ S.a=S.a||{};S.f=S.f||{};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}upd()}
 var L='אבגדה',app=document.getElementById('app'),CACHE={};
 function upd(){var n=Object.keys(S.f).filter(function(k){return S.f[k]}).length;document.getElementById('finlink').textContent='סיום (⚑ '+n+')'}
-function load(n,cb){if(window.LEC&&LEC[n])return cb(LEC[n]);var s=document.createElement('script');s.src=(parseInt(n,10)+4)+'-d'+n+'.js';s.onload=function(){cb(LEC[n])};document.head.appendChild(s)}
+function load(n,cb){if(window.LEC&&LEC[n])return cb(LEC[n]);var s=document.createElement('script');s.src=(parseInt(n,10)+1)+'-d'+n+'.js';s.onload=function(){cb(LEC[n])};document.head.appendChild(s)}
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function home(){var h='<h1>תרגול ממבחני עבר, לפי הרצאות</h1><p class="note">בחר/י תשובה והתשובה מהקובץ תיחשף. סמן/י ⚑ שאלות לחזרה ובסוף לחץ/י "סיום" ליצירת PDF של השאלות המסומנות.</p>';
 LECS.forEach(function(l){var a=0,f=0;for(var k in S.a)if(k.indexOf(l.n+':')==0)a++;for(var k in S.f)if(S.f[k]&&k.indexOf(l.n+':')==0)f++;
